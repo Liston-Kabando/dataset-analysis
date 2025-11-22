@@ -1,0 +1,9 @@
+Date,Region,Product,Units_Sold,Unit_Price,Discount,Customer_Rating
+2025-01-01,North,Widget A,5,25.50,0.05,4.5
+2025-01-02,South,Widget B,3,40.00,0,3.8
+2025-01-03,East,Widget A,7,22.10,0.10,4.2
+2025-01-04,West,Widget C,10,15.00,0,4.9
+2025-01-05,North,Widget B,2,80.00,0.15,3.5
+2025-01-06,East,Widget C,8,55.10,0.05,4.1
+2025-01-07,South,Widget A,6,30.00,0,4.0
+
